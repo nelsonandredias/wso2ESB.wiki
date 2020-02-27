@@ -1,0 +1,1 @@
+Store message with WSO2 Broker queue
